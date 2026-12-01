@@ -112,6 +112,13 @@ nav a:active{transform:scale(.95)}
 html.dark .pill.cat-listen{background:#173a29;color:#7fdcaa}html.dark .pill.cat-tx{background:#3a2a14;color:#ffbe6b}html.dark .pill.cat-sim{background:#2a2346;color:#bba8ff}
 .grid .card.hide,tr.hide{display:none}
 
+/* category legend */
+.catgrid{margin-top:8px}
+.catcard .pill{align-self:flex-start}
+.catcard p{margin:10px 0 0;color:var(--ink);font-size:14.5px;flex:none}
+.catcard .est{margin-top:10px}
+.catline{display:flex;gap:10px;align-items:flex-start;margin:0 0 14px;font-size:14.5px;color:var(--muted)}
+.catline .pill{flex:none;margin-top:1px}
 /* difficulty dots */
 .dots{display:inline-flex;gap:4px;vertical-align:middle}
 .dots i{width:10px;height:10px;border-radius:50%;background:#d3dbe2;display:inline-block}
