@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Overview · AUB RF & Communications Club</title>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js");try{if(localStorage.getItem("rf-theme")==="dark")document.documentElement.classList.add("dark")}catch(e){}</script>
+<script src="script.js" defer></script></head>
+<body><div id="progress"></div><header><svg class="waves" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+<path class="w1" d="M0 60 Q 75 20 150 60 T 300 60 T 450 60 T 600 60 T 750 60 T 900 60 T 1050 60 T 1200 60 T 1350 60 T 1500 60"/>
+<path class="w2" d="M0 70 Q 100 40 200 70 T 400 70 T 600 70 T 800 70 T 1000 70 T 1200 70 T 1400 70 T 1600 70"/></svg><div class="wrap">
+<div class="brand"><div class="logo"><i></i><i></i>RF</div><h1>AUB RF &amp; Communications Club<small>Project feasibility, parts &amp; costs</small></h1>
+<button class="theme" id="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="sun">☀</span><span class="moon">☾</span></button></div>
+<nav><a href="index.html" class="active">Overview</a><a href="rules.html" class="">Rules & licensing</a><a href="ranking.html" class="">Ranking</a><a href="projects.html" class="">Projects</a><a href="aub.html" class="">AUB resources</a><a href="budget.html" class="">Budget</a><a href="sources.html" class="">Sources</a><span class="navglow"></span></nav></div></header>
+<main><div class="wrap">
+<h2>Can we actually build these?</h2>
+<p class="lead">Yes. All 12 projects are doable by 2nd-year students in Lebanon, but three findings change the original plan: sub-GHz LoRa appears not to be allowed, NOAA weather satellites are gone, and most RF gear must be imported.</p>
+<div class="stats">
+<div class="stat reveal"><b data-count="12">12</b><span>projects ranked easy → hard</span></div>
+<div class="stat reveal"><b data-count="360" data-prefix="$">$360</b><span>to start the 5 easiest projects (≈ $426 landed)</span></div>
+<div class="stat reveal"><b data-count="1167" data-prefix="$">$1,167</b><span>for all 12, shared gear bought once (≈ $1,308 landed)</span></div>
+<div class="stat reveal"><b>$0</b><span>for software — everything used is free</span></div>
+</div>
+<div class="card reveal"><h3 style="margin-top:0">Key findings</h3><ol class="findings">
+<li><b>Transmit on 2.4 GHz, not 433/868 MHz.</b> Lebanon's regulator (TRA) lists 2.4 GHz, 5 GHz and 13.56 MHz as allowed short-range bands; it does not list 433 or 868 MHz, and it says 860–960 MHz RFID devices are not allowed (<a href="https://www.tra.gov.lb/QA-Technical-Specs-and-Test-Reports" target="_blank" rel="noopener">TRA Q&amp;A</a>). The LoRa projects therefore use 2.4 GHz LoRa (SX1280). <a href="rules.html">Details →</a></li>
+<li><b>Receiving needs no licence.</b> Seven of the projects only listen. Transmitting on amateur bands would need the Ministry of Telecom exam (<a href="https://ral.org.lb/index.php/licensing-mainmenu-52" target="_blank" rel="noopener">RAL</a>).</li>
+<li><b>NOAA weather satellites are gone.</b> NOAA-15 and NOAA-19 were switched off in August 2025 (<a href="https://ospo.noaa.gov/operations/poes/status.html" target="_blank" rel="noopener">NOAA</a>); the weather project now targets Meteor-M, which is harder.</li>
+<li><b>Microcontrollers are local, RF gear is imported.</b> ESP32s and Raspberry Pis are sold in Lebanon; I found no Lebanese shop selling SDR dongles, LNAs, NanoVNAs or 2.4 GHz LoRa boards. Allow 3–4 weeks for imports.</li>
+<li><b>AUB covers the tools.</b> The Red Room makerspace and the EM, RF & Antennas Lab can provide electronics workstations, 3D printing and lab-grade measurement. <a href="aub.html">Details →</a></li>
+</ol></div>
+<div class="cta reveal"><a class="btn primary" href="ranking.html">See the ranking</a><a class="btn" href="budget.html">Open the budget calculator</a></div>
+<div class="card reveal"><h3 style="margin-top:0">How this site is organised</h3>
+<p><a href="rules.html">Rules &amp; licensing</a> · what you may legally transmit. <a href="ranking.html">Ranking</a> · all 12 projects from easiest to hardest. <a href="projects.html">Projects</a> · one page per project with parts, software and prices. <a href="aub.html">AUB resources</a> · what campus already has. <a href="budget.html">Budget</a> · the club-wide shopping list by phase. <a href="sources.html">Sources</a> · every page used.</p></div>
+</div></main>
+<footer><div class="wrap">Prices in USD, researched 1 December 2026. “Est.” = typical price from comparable listings, not a quote. Imported items: add ~20% for shipping and customs. Fall 2027 launch.</div></footer>
+<button id="totop" aria-label="Back to top">↑</button>
+</body></html>

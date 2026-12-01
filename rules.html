@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rules &amp; licensing · AUB RF & Communications Club</title>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js");try{if(localStorage.getItem("rf-theme")==="dark")document.documentElement.classList.add("dark")}catch(e){}</script>
+<script src="script.js" defer></script></head>
+<body><div id="progress"></div><header><svg class="waves" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+<path class="w1" d="M0 60 Q 75 20 150 60 T 300 60 T 450 60 T 600 60 T 750 60 T 900 60 T 1050 60 T 1200 60 T 1350 60 T 1500 60"/>
+<path class="w2" d="M0 70 Q 100 40 200 70 T 400 70 T 600 70 T 800 70 T 1000 70 T 1200 70 T 1400 70 T 1600 70"/></svg><div class="wrap">
+<div class="brand"><div class="logo"><i></i><i></i>RF</div><h1>AUB RF &amp; Communications Club<small>Project feasibility, parts &amp; costs</small></h1>
+<button class="theme" id="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="sun">☀</span><span class="moon">☾</span></button></div>
+<nav><a href="index.html" class="">Overview</a><a href="rules.html" class="active">Rules & licensing</a><a href="ranking.html" class="">Ranking</a><a href="projects.html" class="">Projects</a><a href="aub.html" class="">AUB resources</a><a href="budget.html" class="">Budget</a><a href="sources.html" class="">Sources</a><span class="navglow"></span></nav></div></header>
+<main><div class="wrap">
+<h2>Rules &amp; licensing</h2>
+<p class="lead">Listening is free; transmitting is only safe on the bands TRA lists. That single rule decides which hardware the club buys.</p>
+<div class="tablewrap"><table><thead><tr><th>Band</th><th>Status in Lebanon</th><th>Club use</th></tr></thead><tbody>
+<tr><td>2.402–2.494 GHz</td><td>Listed as allowed for short-range devices</td><td>ESP32 Wi-Fi / ESP-NOW, 2.4 GHz LoRa (SX1280), fox-hunt beacons</td></tr>
+<tr><td>5.15–5.835 GHz (several sub-bands)</td><td>Listed as allowed; 5 GHz WLAN is for indoor, private use</td><td>Not needed yet</td></tr>
+<tr><td>13.56 MHz</td><td>Allowed for very-low-power RFID</td><td>NFC/RFID demos</td></tr>
+<tr><td>433 MHz, 868 MHz</td><td>Not listed on the TRA Q&amp;A page</td><td>Avoid transmitting until TRA confirms in writing</td></tr>
+<tr><td>860–960 MHz (RFID)</td><td>TRA: “not allowed”</td><td>Do not use (this also covers 868/915 MHz LoRa)</td></tr>
+<tr><td>Any band, receive only</td><td>No transmission, so no spectrum use</td><td>All SDR projects (FM, airband, AIS, ADS-B, GNSS, H-line, Meteor-M)</td></tr>
+</tbody></table></div>
+<p class="est">Source: <a href="https://www.tra.gov.lb/QA-Technical-Specs-and-Test-Reports" target="_blank" rel="noopener">TRA — Technical specs &amp; test reports Q&amp;A</a>. The page lists bands per application; email TRA to confirm the club's specific use before launch.</p>
+<div class="callout"><b>Import note.</b> TRA runs a type-approval regime for radio equipment brought into Lebanon, with an exemption for certain items imported by individuals for personal use. Small hobby boards normally arrive as personal parcels, but if AUB purchasing imports them, ask whether type approval applies.</div>
+<h3>Getting an amateur radio licence later</h3>
+<p>If the club wants to transmit on amateur bands one day, members sit the Ministry of Telecommunications exam (interview, then written and practical tests), apply at the Ministry in Riad Al Solh, Beirut, and receive an OD5 call sign. <a href="https://ral.org.lb/index.php/licensing-mainmenu-52" target="_blank" rel="noopener">Radio Amateurs of Lebanon (RAL)</a> can advise and is a natural partner for the club.</p>
+<div class="pager"><a href="index.html">← Overview</a><a href="ranking.html">Ranking →</a></div>
+</div></main>
+<footer><div class="wrap">Prices in USD, researched 1 December 2026. “Est.” = typical price from comparable listings, not a quote. Imported items: add ~20% for shipping and customs. Fall 2027 launch.</div></footer>
+<button id="totop" aria-label="Back to top">↑</button>
+</body></html>
